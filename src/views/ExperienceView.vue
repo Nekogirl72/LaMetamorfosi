@@ -18,7 +18,9 @@ const escenaActual = computed(() => escenas[escenaActualId.value] || escenas.ini
 
 const estiloFondo = computed(() => {
   if (!escenaActual.value.imagen) return {};
-  return { backgroundImage: `url("${encodeURI(escenaActual.value.imagen)}")` };
+  const base = import.meta.env.BASE_URL || '/';
+  const rutaRelativa = escenaActual.value.imagen.replace(/^\/+/, '');
+  return { backgroundImage: `url("${encodeURI(`${base}${rutaRelativa}`)}")` };
 });
 
 const tieneCajaContenido = computed(() => {
