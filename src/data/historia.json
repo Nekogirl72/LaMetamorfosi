@@ -1,0 +1,159 @@
+{
+ 
+  "inicio_eco": {
+    "id": "inicio_eco",
+    "imagen": "/FOTOS/1 Presenta Eco.jpeg",
+    "alt": "Il·lustració en blanc i negre de la nimfa Eco, una jove de cabells llargs i ondulats amb una túnica grega, que camina descalça per un bosc fosc ple d'arbres.",
+    "texto": "Eco era una nimfa grega que vivia als boscos i les muntanyes, coneguda per la seva bellesa i la seva gran facilitat per parlar. Era alegre, sociable i molt xerraire, i gaudia de conversar amb els altres.",
+    "tipo": "continuar",
+    "siguiente": "intro_jupiter"
+  },
+  "intro_jupiter": {
+    "id": "intro_jupiter",
+    "imagen": "/FOTOS/2 ayudas a Zeus pregunta.jpg",
+    "alt": "Il·lustració en blanc i negre de Júpiter, un home gran de barba i cabells llargs amb una túnica grega, que parla amb gestos de les mans amb la nimfa Eco, una jove de cabells llargs, en un bosc fosc ple d'arbres.",
+    "texto": "Júpiter, déu del cel i rei dels déus, era conegut per les seves nombroses aventures amoroses amb nimfes, fet que provocava la gelosia de la seva esposa Hera.",
+    "tipo": "continuar",
+    "siguiente": "decision_eco"
+  },
+  "decision_eco": {
+    "id": "decision_eco",
+    "imagen": "/FOTOS/2 ayudas a Zeus pregunta.jpg",
+    "alt": "Il·lustració en blanc i negre de Júpiter, un home gran de barba i cabells llargs amb una túnica grega, que parla amb gestos de les mans amb la nimfa Eco, una jove de cabells llargs, en un bosc fosc ple d'arbres.",
+    "texto": "Eco, estaries disposada a protegir Júpiter i distreure Hera mentre ell s'escapa amb altres nimfes?",
+    "tipo": "decision",
+    "opciones": [
+      {
+        "texto": "Sí, ajudar a Júpiter",
+        "destino": "ajudar_Jupiter"
+      },
+      {
+        "texto": "No, no ajudar-lo",
+        "destino": "final_alternativo_1"
+      }
+    ]
+  },
+  "ajudar_Jupiter": {
+    "id": "ajudar_Jupiter",
+    "imagen": "/FOTOS/enfada Hera.jpg",
+    "alt": "Il·lustració en blanc i negre de la nimfa Eco, una jove de cabells llargs i túnica, que parla amb gestos de les mans amb Hera, una dona amb diadema i mantell, en un bosc.",
+    "texto": "Has escollit que sí: acceptes ajudar Júpiter i et compromets a distreure Hera i ocultar-li les seves infidelitats amb altres nimfes perquè no descobreixi que l'està enganyant.",
+    "tipo": "continuar",
+    "siguiente": "enfado_Hera"
+  },
+  "enfado_Hera": {
+    "id": "enfado_Hera",
+    "imagen": "/FOTOS/enfado no.jpg",
+    "alt": "Il·lustració en blanc i negre d'Eco de genolls al bosc després de ser castigada i quedar sense veu i hi ha Hera al davant enfadada.",
+    "texto": "Hera, després de descobrir que Júpiter l'enganya amb altres nimfes, s'adona que Eco l'ha estat ajudant a ocultar les seves infidelitats i se sent profundament traïda. Enfurismada, decideix castigar-la traient-li la veu: a partir d'aquell moment, Eco ja no podrà parlar lliurement i només podrà repetir les últimes paraules que diguin els altres.",
+    "tipo": "continuar",
+    "siguiente": "inici_narcis"
+  },
+  "final_alternativo_1": {
+    "id": "final_alternativo_1",
+    "imagen": "/FOTOS/3 no ayudas Zeus (final 1).jpg",
+    "alt": "Il·lustració en blanc i negre de Júpiter, un home gran de barba i cabells llargs amb una túnica grega, i Eco convertida en gos mirant-lo",
+    "texto": "Júpiter, furiós per la teva desobediència, decideix castigar-te transformant-te en un gos, condemnant-te a perdre la teva forma humana per sempre més. Prefereixes continuar amb l'altra decisió?",
+    "tipo": "continuar",
+    "siguiente": "ajudar_Jupiter"
+  },
+  "inici_narcis": {
+    "id": "inici_narcis",
+    "tipo": "portada",
+    "titol": "NARCÍS",
+    "textoBotó": "Continuar",
+    "siguiente": "intro_narcis"
+  },
+
+    "intro_narcis": {
+    "id": "intro_narcis",
+    "imagen": "/FOTOS/6 presenta Narcis.jpg",
+    "alt": "Il·lustració en blanc i negre de Narcís, un jove amb túnica grega i un bastó a la mà, dempeus enmig d'un bosc fosc envoltat d'arbres.",
+    "texto": "Narcís era un jove d'una bellesa extraordinària, amb uns trets tan perfectes que captivava tothom que el veia. Era conegut pel seu orgull i la seva vanitat. La seva bellesa el convertia en una figura molt popular entre les nimfes i els habitants dels boscos.",
+    "tipo": "continuar",
+    "siguiente": "pregunta_narcis"
+  },
+  
+  "pregunta_narcis": {
+    "id": "pregunta_narcis",
+    "imagen": "/FOTOS/Narcís noia.jpeg",
+    "alt": "Il·lustració en blanc i negre de Narcís, un jove amb túnica grega i un bastó a la mà, davant d'una noia jove i guapa amb cabell llarg i túnica, dempeus enmig d'un bosc fosc envoltat d'arbres.",
+    "texto": "Durant un passeig pel bosc, et trobes amb una jove que queda enamorada de la teva bellesa i intenta apropar-se a tu. Quan et confessa els seus sentiments, has de decidir si vols correspondre al seu amor o prefereixes rebutjar-lo. Què vols fer: acceptar el seu amor o rebutjar-lo?",
+    "tipo": "decision",
+    "opciones": [
+      {
+        "texto": "Acceptar el seu amor",
+        "destino": "acceptar_amor"
+      },
+      {
+        "texto": "Rebutjar-lo",
+        "destino": "rebutjar_lo"
+      }
+    ]
+  },
+  "acceptar_amor": {
+    "id": "acceptar_amor",
+    "imagen": "/FOTOS/7 Casamiento (final 2).jpg",
+    "alt": "Il·lustració en blanc i negre d'una noia amb túnica llarga i un anell a la mà i Narcís, un jove amb túnica curta grega, tots dos somrients i sostenint una corona de fulles entre els dos enmig d'un bosc fosc envoltat d'arbres.",
+    "texto": "Decideixes acceptar el seu amor. Amb el temps, tots dos us enamoreu profundament i decidiu unir les vostres vides en matrimoni. Finalment, us caseu i comenceu una vida junts, plena d'amor i felicitat. Vols continuar la història seguint el mite original?",
+    "tipo": "continuar",
+    "siguiente": "rebutjar_lo"
+  },
+  "rebutjar_lo": {
+    "id": "rebutjar_lo",
+    "imagen": "/FOTOS/9 Diosa castiga Narcis.jpg",
+    "alt": "Il·lustració en blanc i negre de Nèmesi, una deessa amb túnica llarga i els braços creuats a l'altra banda del riu, i Narcís, un jove amb túnica grega agenollat mirant el seu reflex a l'aigua enmig d'un bosc fosc envoltat d'arbres",
+    "texto": "Decideixes rebutjar el seu amor. La jove, trista i decebuda, marxa del bosc amb el cor trencat. Tu continues el teu camí, sense correspondre als seus sentiments. Però Nèmesi, la deessa de la venjança, en veure el teu orgull i menyspreu, decideix castigar-te per la teva vanitat.",
+    "tipo": "continuar",
+    "siguiente": "narcís_riu"
+  },
+  "narcís_riu": {
+    "id": "narcís_riu",
+    "imagen": "/FOTOS/10 Eco mira Narcis.jpg",
+    "alt": "Il·lustració en blanc i negre d'Eco, una jove amb túnica i cabells llargs recollits amagada entre el fullatge a la vora del riu, i Narcís, un jove amb cabells arrissats, ofegant-se a l'aigua amb un braç alçat i una sandàlia a la roca, enmig d'un bosc fosc envoltat d'arbres.",
+    "texto": "Tornem al punt de vista d'Eco. Mentre passeges pel bosc, veus Narcís ajupit a la vora d'un riu, contemplant embadalit el seu reflex a l'aigua. Sembla fascinat per la seva pròpia imatge i no aparta la mirada ni un instant. Vols apropar-te a Narcís o prefereixes observar-lo des de lluny?",
+    "tipo": "decision",
+    "opciones": [
+      {
+        "texto": "Apropar-te a Narcís",
+        "destino": "apropar-te_narcis"
+      },
+      {
+        "texto": "Observar-lo des de lluny",
+        "destino": "observar_narcis"
+      }
+    ]
+  },
+  "apropar-te_narcis": {
+    "id": "apropar-te_narcis",
+    "imagen": "/FOTOS/12 Eco se acerca 2.jpg",
+    "alt": "Il·lustració en blanc i negre d'Eco amb túnica acostant-se a Narcís, un jove amb túnica grega agenollat davant el seu reflex a l'aigua del riu mentre ella li toca l'espatlla, enmig d'un bosc fosc amb arbres.",
+    "texto": "Decideixes apropar-te a Narcís i, reunint tot el teu valor, li confesses els teus sentiments. Però Narcís, en veure't, et rebutja amb fredor i menysprea el teu amor. Trista i desconsolada, et veus obligada a allunyar-te d'ell amb el cor trencat.",
+    "tipo": "continuar",
+    "siguiente": "pantalla_dividida1"
+  },
+  "observar_narcis": {
+    "id": "observar_narcis",
+    "imagen": "/FOTOS/11 No se acerca (final).jpg",
+    "alt": "Il·lustració en blanc i negre d'Eco amb túnica observant des de la vegetació de la riba com Narcís s'ofega al riu amb un braç aixecat, enmig d'un bosc fosc amb arbres.",
+    "texto": "Decideixes no apropar-te a Narcís i continues observant-lo des de lluny. Fascinat pel seu propi reflex, s'inclina cada vegada més sobre l'aigua fins que perd l'equilibri i cau al riu. Incapaç de sortir-ne, acaba ofegant-se. Vols tornar enrere i apropar-te a Narcís?",
+    "tipo": "continuar",
+    "siguiente": "apropar-te_narcis"
+  },
+  "pantalla_dividida1": {
+    "id": "pantalla_dividida1",
+    "imagen": "/FOTOS/13 Final.jpeg",
+    "alt": "Il·lustració en blanc i negre dividida en dues escenes: a l'esquerra, Eco, una jove amb túnica i cabells llargs recollits, asseguda i abraçant-se els genolls amb posat trist dins d'una cova rocosa; a la dreta, Narcís, un jove amb cabells arrissats, ofegant-se a l'aigua del riu amb un braç alçat enmig d'un bosc fosc envoltat d'arbres.",
+    "textoEsquerra": "Després del rebuig de Narcís, et sents tan trista i desconsolada que decideixes allunyar-te de tothom. Et refugies en una cova, on et consumeixes a poc a poc de tristesa fins que només en queda la teva veu, que continua repetint les últimes paraules dels altres. Des d'aleshores, el teu eco ressona per les muntanyes i les coves.",
+    "textoDreta": "Després de rebutjar Eco, tornes a contemplar el teu reflex a l'aigua del riu. Cada vegada més fascinat per la teva pròpia imatge, t'inclines per intentar apropar-t'hi, però perds l'equilibri i caus a l'aigua. Incapaç de sortir-ne, acabes ofegant-te al riu.",
+    "tipo": "continuar",
+    "siguiente": "pantalla_dividida2"
+  },
+  "pantalla_dividida2": {
+  "id": "pantalla_dividida2",
+  "imagen": "/FOTOS/14 Final final.jpeg",
+  "alt": "Il·lustració en blanc i negre dividida en dues parts: a l'esquerra, la paraula ECO repetida cinc vegades en diferents posicions; a la dreta, una flor de narcís alçada a la vora del riu amb el seu reflex a l'aigua, enmig d'un bosc fosc envoltat d'arbres.",
+  "tipo": "final",
+  "esFinal": true
+}
+}
