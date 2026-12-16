@@ -1,5 +1,8 @@
+
 <script setup>
-defineProps({
+import { computed } from 'vue';
+
+const props = defineProps({
   escena: {
     type: Object,
     required: true
@@ -7,6 +10,17 @@ defineProps({
 });
 
 defineEmits(['reiniciar']);
+
+const estiloFondo = computed(() => {
+  if (!props.escena.imagen) return {};
+
+  const base = import.meta.env.BASE_URL || '/';
+  const rutaRelativa = props.escena.imagen.replace(/^\/+/, '');
+
+  return {
+    backgroundImage: `url("${encodeURI(`${base}${rutaRelativa}`)}")`
+  };
+});
 </script>
 
 <template>
@@ -14,9 +28,11 @@ defineEmits(['reiniciar']);
     class="pantalla final"
     role="button"
     tabindex="0"
-    :style="{ backgroundImage: `url('${encodeURI(escena.imagen)}')` }"
+    :style="estiloFondo"
     :aria-label="escena.alt || 'Final de la història. Fes clic per tornar a començar'"
     @click="$emit('reiniciar')"
+    @keydown.enter="$emit('reiniciar')"
+    @keydown.space.prevent="$emit('reiniciar')"
   ></section>
 </template>
 
