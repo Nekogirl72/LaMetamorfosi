@@ -1,37 +1,81 @@
-# eco-y-narciso
+# Eco y Narciso
 
-This template should help get you started developing with Vue 3 in Vite.
+Experiencia web interactiva basada en el mito griego de Eco y Narciso. La historia combina ilustraciones en blanco y negro, texto narrativo y decisiones del usuario para recorrer diferentes escenas y finales.
 
-## Recommended IDE Setup
+El proyecto se ha desarrollado con Vue 3 y Vite. Las decisiones de cada escena permiten modificar el recorrido de la historia, volver atrás y explorar alternativas.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Cómo utilizar la experiencia
 
-## Recommended Browser Setup
+1. Abrir la aplicación y pulsar **«Començar experiència»**.
+2. Leer las escenas y pulsar **Continuar** para avanzar.
+3. Cuando aparezca una decisión, elegir una de las opciones disponibles.
+4. Usar **Desfer decisió** para volver a la escena anterior.
+5. Pulsar la pantalla final para reiniciar la historia.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+### Controles de teclado
 
-## Customize configuration
+- **Enter** o **Espacio**: continuar en las escenas con texto.
+- **1**, **2**, etc.: elegir una opción en una decisión.
+- **Escape** o **Retroceso**: volver a la escena anterior.
+- Se puede pausar o activar la animación de entrada desde el botón superior derecho.
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Tecnologías utilizadas
 
-## Project Setup
+- Vue 3
+- Vite
+- Vue Router
+- GSAP
+- PaperCSS
+- Firebase Hosting
+
+## Requisitos
+
+- Node.js según la versión indicada en `package.json`: Node.js 22.18 o superior, o 24.12 o superior.
+- npm
+
+## Instalación y ejecución
+
+Desde la carpeta del proyecto:
 
 ```sh
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+Vite mostrará en la terminal la dirección local de la aplicación, normalmente `http://localhost:5173`.
+
+## Crear una versión de producción
 
 ```sh
 npm run build
+```
+
+Los archivos preparados para publicar se generarán en la carpeta `dist`.
+
+Para comprobar localmente la versión compilada:
+
+```sh
+npm run preview
+```
+
+## Estructura del proyecto
+
+- `src/views/IntroView.vue`: pantalla inicial de la experiencia.
+- `src/views/ExperienceView.vue`: visualización de escenas, decisiones, controles y navegación.
+- `src/views/FinalView.vue`: pantalla final y reinicio.
+- `src/data/historia.json`: texto, imágenes, opciones y relaciones entre escenas.
+- `src/router/index.js`: rutas de la aplicación.
+- `public/FOTOS/`: ilustraciones utilizadas por la historia.
+- `firebase.json`: configuración de despliegue con Firebase Hosting.
+- `vite.config.js`: configuración del entorno Vite.
+
+## Modificar la historia
+
+Las escenas se encuentran en `src/data/historia.json`. Cada escena puede indicar una imagen, un texto, el tipo de página y su siguiente destino.
+
+- `tipo: "continuar"`: muestra un botón para avanzar.
+- `tipo: "decision"`: presenta opciones; cada opción contiene su texto y el identificador de destino.
+- `tipo: "portada"`: muestra una pantalla de título.
+- `esFinal: true`: identifica la escena final.
+
+Las rutas públicas de las imágenes deben comenzar por `/FOTOS/` y corresponder con los archivos incluidos en `public/FOTOS/`.
